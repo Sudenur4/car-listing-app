@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/recycler_row"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="e_mail"
+        android:textSize="20sp"
+        android:layout_margin="4dp"
+        android:textColor="#0D0C0C"
+        android:id="@+id/recycler_row_email"
+        >
+
+    </TextView>
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/ic_launcher_background" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Baslık"
+        android:textSize="20sp"
+        android:layout_margin="4dp"
+        android:textColor="#B81818"
+        android:id="@+id/recycler_row_Baslık"
+        >
+
+    </TextView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Marka"
+        android:textSize="20sp"
+        android:layout_margin="4dp"
+        android:textColor="#B81818"
+        android:id="@+id/recycler_row_marka"
+        >
+
+    </TextView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Model"
+        android:textSize="20sp"
+        android:layout_margin="4dp"
+        android:textColor="#B81818"
+        android:id="@+id/recycler_row_model"
+        >
+
+    </TextView>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fiyat"
+        android:textSize="20sp"
+        android:layout_margin="4dp"
+        android:textColor="#B81818"
+        android:id="@+id/recycler_row_fiyat"
+        >
+
+    </TextView>
+</LinearLayout>
